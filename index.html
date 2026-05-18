@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NorthLine Outfitters</title>
+    <meta
+      name="description"
+      content="NorthLine Outfitters sells rugged outdoor, truck, work, and everyday utility gear."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="NorthLine Outfitters home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2 15.4 8.6 22 12l-6.6 3.4L12 22l-3.4-6.6L2 12l6.6-3.4L12 2Z" />
+            <path d="m12 7 2 5-2 5-2-5 2-5Z" />
+          </svg>
+        </span>
+        <span>
+          <strong>NORTHLINE</strong>
+          <small>OUTFITTERS</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="button button-primary header-cta" href="#shop">Shop Now</a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-content">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.8 14.7 8.7l6.5.7-4.9 4.3 1.4 6.4-5.7-3.3-5.7 3.3 1.4-6.4-4.9-4.3 6.5-.7L12 2.8Z" />
+              </svg>
+              Built for adventure. Ready for everyday.
+            </p>
+            <h1>NorthLine Outfitters</h1>
+            <p class="hero-lede">
+              Rugged outdoor gear, truck accessories, work-ready tools, and useful everyday finds
+              selected for value, function, and reliability.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#shop">Start Shopping</a>
+              <a class="button button-secondary" href="#featured">View Featured Gear</a>
+            </div>
+          </div>
+
+          <div class="hero-panel reveal reveal-late" aria-label="NorthLine product preview">
+            <div class="panel-photo">
+              <img
+                src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1200&q=80"
+                alt="Camping gear under a tent in an outdoor setting"
+              />
+              <div class="panel-badge">NEW STORE</div>
+            </div>
+            <div class="panel-body">
+              <svg class="panel-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m3 20 7.5-13 3.3 5.7L16 9l5 11H3Z" />
+              </svg>
+              <div>
+                <h2>Gear that works as hard as you do.</h2>
+                <p>Outdoor · Work · Truck · Everyday Utility</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="shop" class="section">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">Shop Categories</p>
+            <h2>What We Sell</h2>
+          </div>
+          <p>
+            Focused, practical products that fit the NorthLine brand and help buyers find useful
+            gear fast.
+          </p>
+        </div>
+
+        <div class="category-grid">
+          <article class="category-card">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m3 20 7.5-13 3.3 5.7L16 9l5 11H3Z" /></svg>
+            </span>
+            <h3>Trail-Ready Gear</h3>
+            <p>Outdoor essentials built for camping, hiking, hunting trips, and weekend adventure.</p>
+          </article>
+          <article class="category-card">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 7h11v9H3V7Zm11 3h3.5L21 14v2h-7v-6ZM6.5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm11 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" /></svg>
+            </span>
+            <h3>Truck & Work Accessories</h3>
+            <p>Practical items for your truck, garage, jobsite, and everyday carry setup.</p>
+          </article>
+          <article class="category-card">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 13H7L6 8Zm3 0a3 3 0 0 1 6 0" /></svg>
+            </span>
+            <h3>Everyday Utility Finds</h3>
+            <p>Useful products that make life easier, cleaner, more organized, and more prepared.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="featured" class="featured-band">
+        <div class="section featured-inner">
+          <p class="kicker">Featured Finds</p>
+          <div class="chip-row">
+            <span>Tape Measures</span>
+            <span>LED Work Lights</span>
+            <span>Dry Bags</span>
+            <span>Ratchet Straps</span>
+            <span>Phone Mounts</span>
+            <span>Camping Lanterns</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about-grid">
+        <div>
+          <p class="kicker">About NorthLine</p>
+          <h2>Simple gear. Honest value. Built around real-life use.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            NorthLine Outfitters was created for people who like practical gear that looks good,
+            works well, and does not overcomplicate things.
+          </p>
+          <p>
+            Whether you are heading to the jobsite, packing for a weekend trip, organizing your
+            truck, or looking for useful everyday items, our goal is to make shopping easy and
+            reliable.
+          </p>
+        </div>
+      </section>
+
+      <section id="why" class="section reason-grid" aria-label="Why shop NorthLine">
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3V7Zm11 3h3.5L21 14v2h-7v-6ZM6.5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm11 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" /></svg>
+          <h3>Fast Shipping</h3>
+          <p>Orders are processed quickly with clear updates from checkout to delivery.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 7v5c0 5-3.4 8.6-8 9-4.6-.4-8-4-8-9V7l8-4Zm-3 9 2 2 4-5" /></svg>
+          <h3>Quality Focused</h3>
+          <p>Products are selected with usefulness, durability, and value in mind.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4V6Zm0 1 8 6 8-6" /></svg>
+          <h3>Customer First</h3>
+          <p>Questions, issues, and order support are handled with clear communication.</p>
+        </article>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div>
+          <h2>Ready to gear up?</h2>
+          <p>Shop rugged outdoor, truck, work, and everyday essentials from NorthLine Outfitters.</p>
+        </div>
+        <a class="button button-dark" href="#shop">Shop Now</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 NorthLine Outfitters. Outdoor, work, truck, and everyday utility gear.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
